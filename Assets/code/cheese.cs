@@ -26,6 +26,7 @@ public class cheese : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+
         ball = GetComponent<CircleCollider2D>();
         box = GetComponent<BoxCollider2D>();
         prism = GetComponent<PolygonCollider2D>();
@@ -54,6 +55,7 @@ public class cheese : MonoBehaviour
     {
         if (fase == 0)
         {
+
             Destroy(gameObject);
         }
     }
